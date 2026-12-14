@@ -522,6 +522,6 @@ Read the docs for the endpoint, the auth header, the date format, the response e
 
 ## 👤 Author
 
-**Omar**: [GitHub](https://github.com/AerospaceBoss) · [LinkedIn](www.linkedin.com/in/eng-omar-sameh)
+**Omar**: [GitHub](https://github.com/AerospaceBoss) · [LinkedIn](https://www.linkedin.com/in/eng-omar-sameh)
 
 > If this project helped you, consider giving it a ⭐
