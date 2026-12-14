@@ -1,0 +1,5 @@
+requests
+python-dotenv
+azure-storage-blob
+pandas
+dbt-snowflake

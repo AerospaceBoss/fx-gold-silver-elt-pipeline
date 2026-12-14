@@ -1,0 +1,15 @@
+sources:
+  - name: commerce_pipeline_source
+    database: commerce_pipeline_db  
+    schema: RAW
+    config:
+      freshness:
+        warn_after: {count: 7, period: day}
+        error_after: {count: 30, period: day}
+    tables:
+      - name: exchange_rate
+        loaded_at_field: ingested_at # Replace with your actual timestamp column
+      - name: gold_prices
+        loaded_at_field: ingested_at
+      - name: silver_prices
+        loaded_at_field: ingested_at
