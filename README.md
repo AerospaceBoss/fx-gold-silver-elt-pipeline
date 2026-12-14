@@ -514,11 +514,8 @@ Read the docs for the endpoint, the auth header, the date format, the response e
 
 ## 🔭 Known Limitations & Roadmap
 
-- [ ] **Scheduling.** The DAG currently runs on manual trigger with a fixed date window set by constants. A daily scheduled DAG (last few days) plus a separate backfill DAG would make runs fully automatic.
-- [ ] **Forward-fill for weekends and holidays** in the metals series, with explicit "filled" flags.
 - [ ] **Alerting** on task failure (Slack or email).
 - [ ] **CI** with GitHub Actions running `dbt build` and SQL linting.
-- [ ] **Least-privilege Snowflake roles** instead of an admin role for ingestion.
 - [ ] **Secrets management** with Airflow Connections or a secrets backend instead of `.env` and a baked-in `config.toml`.
 
 ---
